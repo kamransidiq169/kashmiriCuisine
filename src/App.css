@@ -1,0 +1,1232 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+    font-family: "Jost", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+li {
+    list-style-type: none;
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* Makes sure it stays on top of other content */
+  background-color: white; /* Optional: prevents transparency issues */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: adds subtle shadow */
+}
+.container {
+    max-width: 1300px;
+    margin: 0px auto;
+}
+
+.navbarContainer {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.logo h1 {
+    font-size: 32px;
+    font-weight: 700;
+    background-image: linear-gradient(to right, #703810, #814928);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    letter-spacing: 1.3px;
+}
+
+.lists {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.lists li {
+    font-size: 19px;
+    cursor: pointer;
+    color: black;
+}
+
+.searchAddSign {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 7px;
+}
+
+.icon {
+    font-size: 29px;
+    color: rgb(20, 99, 131);
+    cursor: pointer;
+}
+
+.signIn {
+    padding: 10px 25px;
+    font-size: 17px;
+    background-color: white;
+    color: rgb(92, 60, 13);
+    cursor: pointer;
+    border-radius: 30px;
+    border: 1px solid gray;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500;
+}
+
+.signIn:hover {
+    box-shadow: 0 4px 12px rgba(108, 108, 114, 0.966);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+
+}
+
+.active {
+    color: rgb(65, 45, 10);
+    border-bottom: 2px solid gray;
+    padding-bottom: 2px;
+    text-decoration: none;
+}
+
+.heroImage {
+    max-width: 1280px;
+    height: 700px;
+    background-image: url("/oo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+    margin-top: 60px;
+    filter: contrast(1);
+    filter: brightness(0.9);
+}
+
+.heroInformation {
+    width: 600px;
+    height: 550px;
+    padding-top: 150px;
+    padding-left: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.heroInformation h1 {
+    font-size: 55px;
+    font-weight: 600;
+    color: rgb(194, 115, 13);
+    letter-spacing: 1.2px;
+    filter: brightness(13);
+}
+
+.heroInformation p {
+    font-size: 21px;
+    color: rgb(194, 115, 13);
+    letter-spacing: 1.2px;
+    font-weight: 500;
+    filter: brightness(13);
+}
+
+.viewMenu {
+    width: 170px;
+    height: auto;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    border-radius: 8px;
+    background-color: white;
+    color: rgb(194, 115, 13);
+    transition: border 0.3s ease;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.viewMenu:hover {
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+
+}
+
+.ristaImg {
+    width: 150px;
+    height: 150px;
+}
+
+.kebabImg {
+    width: 150px;
+    height: 150px;
+}
+
+.chickenImg {
+    width: 150px;
+    height: 150px;
+}
+
+.dhaniImg {
+    width: 150px;
+    height: 150px;
+}
+
+.ristaImg {
+    width: 150px;
+    height: 150px;
+}
+
+.tabakhImg {
+    width: 150px;
+    height: 150px;
+}
+
+.shamiImg {
+    width: 150px;
+    height: 150px;
+}
+
+.goshtabImg {
+    width: 150px;
+    height: 150px;
+}
+
+.wazwaanDishes {
+    width: 150px;
+    height: 150px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.exploreInformation {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.exploreInformation h1 {
+    font-size: 40px;
+    font-weight: 500;
+    color: rgb(255, 124, 2);
+    letter-spacing: 1.2px;
+    word-spacing: 1px;
+}
+
+.exploreInformation p {
+    width: 800px;
+    font-size: 21px;
+    color: black;
+    font-weight: 400;
+    word-spacing: 1.2px;
+}
+
+.exploreMenuImages {
+    display: flex;
+    align-items: center;
+    gap: 37px;
+
+}
+
+.exploreMenuImages p {
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    font-size: 19px;
+    color: gray;
+}
+
+.topDishes {
+    margin-top: 60px;
+}
+
+.topDishes h2 {
+    font-size: 40px;
+    font-weight: 500;
+    color: rgb(124, 75, 30);
+    letter-spacing: 1.2px;
+    word-spacing: 1px;
+}
+
+.wazwaanContainer {
+    margin-top: 23px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+}
+
+.wazwaanInformation {
+    max-width: 450px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.wazwaanInformation img {
+    border-radius: 12px;
+    width: 320px;
+    height: 450px;
+}
+
+.nameRating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.priceRating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.priceRating p {
+    font-size: 23px;
+    color: rgb(255, 124, 2);
+    font-weight: 400;
+}
+
+.starRating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.yellow {
+    color: rgb(236, 122, 15);
+
+}
+
+.white {
+    color: rgb(236, 122, 15);
+}
+
+.wazwaanInformation {
+    position: relative;
+}
+
+.wazwaanInformation .add {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    color: black;
+    right: 20px;
+    bottom: 80px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.foodItemCounter {
+    position: absolute;
+    bottom: 80px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px;
+    border-radius: 50px;
+    background-color: white;
+}
+
+.foodItemCounter i {
+    display: grid;
+    place-items: center;
+}
+
+.sub {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(245, 172, 172);
+    color: red;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cadd {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(202, 245, 211);
+    color: rgb(73, 253, 2);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.MobileContainer {
+    margin-top: 40px;
+}
+
+.mobileInformation {
+    display: grid;
+    place-items: center;
+    gap: 15px;
+}
+
+.mobileInformation h2 {
+    font-size: 35px;
+    width: 550px;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.9px;
+    color: rgb(90, 62, 31);
+}
+
+.mobileImages {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mobileImages img {
+    width: 250px;
+    height: 65px;
+    cursor: pointer;
+    border: 1px solid white;
+    margin-bottom: 40px;
+}
+
+.footerContainer {
+    width: 100vw;
+    height: auto;
+    background-color: rgb(67, 69, 77);
+    padding: 20px 5px;
+}
+
+.footerInformation {
+    display: flex;
+    justify-content: space-between;
+}
+
+.socialFooter {
+    width: 430px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.socialFooter h1 {
+    font-size: 32px;
+    font-weight: 700;
+    background-image: linear-gradient(to right, #ff6a00, #ee0979);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    letter-spacing: 1.3px;
+}
+
+.socialFooter p {
+    font-size: 18px;
+    color: white;
+}
+
+.sIcons {
+    display: flex;
+    gap: 10px;
+}
+
+.sIcons i {
+    font-size: 35px;
+    cursor: pointer;
+    color: white;
+}
+
+.infoFooter h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1.3px;
+}
+.infoFooter ul{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: white;
+    margin-top: 15px;
+}
+.touchFooter h1{
+   font-size: 32px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1.3px;
+}
+.ceinfo{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    margin-top: 15px;
+}
+.footerInformation hr{
+    width: 100%;
+    height: 2px;
+    color: rgb(185, 181, 181);
+    margin-top: 10px;
+}
+.signInContainer{
+    position: relative;
+}
+.sign{
+    position: absolute;
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px 23px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  background-color:rgb(245, 245, 245);
+  z-index:1;
+  top: 200px;
+  left: 780px;
+  animation: fadeIn 0.5s ease-in forwards;
+
+}
+.signInUpper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.signInUpper i{
+    cursor: pointer;
+}
+.signUpInputs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.signUpInputs input{
+    padding: 10px 15px;
+    border-radius: 4px;
+    border: 1px solid gray;
+    outline: none;
+    cursor: pointer;
+
+}
+.signUpInputs button{
+      padding: 10px 15px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 400;
+    background-color: #fd7819;
+    color: white;
+}
+.sign span{
+    cursor: pointer;
+    color: #fd7819;
+}
+.sign p{
+    color: gray;
+}
+.inputCheckbox{
+    display: flex;
+    gap: 10px;
+}
+.inputCheckbox p{
+    margin-top: 18px;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.cartInformation{
+    margin: 10px 0;
+    color: rgb(59, 59, 59);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cartInformation p{
+    font-size: 16px;
+}
+.cartInside img{
+width: 30px;
+height: 50px;
+}
+.cartInside{
+    max-width: 1275px;
+    height: auto;
+    margin: 10px 0;
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cartInside p{
+    font-size: 15px;
+}
+.crossIcon{
+    cursor: pointer;
+}
+.price{
+    margin-right: 20px;
+}
+.quantity{
+    margin-right:35px ;
+}
+.mainContent {
+  min-height: calc(85vh - 200px); /* Estimate footer height */
+  padding: 20px;
+}
+.footerContainer {
+  position: relative;
+  background-color: #222;
+  color: #fff;
+  padding: 40px 0;
+  width: 100%;
+}
+.cs hr{
+    height: 1px;
+    background-color: gray;
+}
+.cartTotal{
+
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.subtotal{
+       max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.subtotal p{
+    font-size: 21px;
+    color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 250px;
+}
+.subtotal h3{
+    font-size: 21px;
+    color: rgb(43, 42, 42);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 250px;
+}
+.subtotal button{
+    width: 250px;
+    height: 35px;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: rgb(216, 92, 10);
+    padding: 8px 19px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.promoCode{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.promoCode p{
+    font-size: 15px;
+    color: gray;
+}
+.promoSubmit{
+    display: flex;
+}.promoSubmit input{
+    width: 250px;
+    padding: 10px 15px;
+    border: 1px solid rgb(175, 174, 174);
+    outline: none;
+      border-radius: 7px 0 0 7px;
+}
+.promoSubmit button{
+    padding: 10px 25px;
+    background-color: black;
+    color: white;
+    border-radius: 0  7px 7px 0;
+    cursor: pointer;
+}
+.dot{
+ color: gray
+}
+.cartContainer{
+    margin-top: 100px;
+}
+.paymentContainer{
+    margin-top: 170px;
+}
+.deliveryTotal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.deliveryInformation{
+ max-width: 500px;
+ height: auto;
+ display: flex;
+ flex-direction: column;
+ gap: 15px;
+ padding: 10px 15px;
+}
+.deliveryInformation h2{
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+.deliveryInformation input{
+    padding: 8px 15px;
+    border: 1px solid silver;
+    border-radius: 5px;
+}
+.firstLast{
+    display: flex;
+    gap: 15px;
+}
+.cszc{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+.payment{
+    text-decoration: none;
+}
+.cartBadge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: rgb(32, 21, 21);
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+.menuContainer{
+    padding-top: 30px;
+}
+.mobilep{
+    padding-top: 190px;
+}
+.contactContainer {
+    margin-top: 80px;
+  padding: 60px 0;
+  /* background-color: #f9f9f9; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contactContainer .container {
+  max-width: 800px;
+  margin: 10px auto;
+  padding: 0 20px;
+}
+
+.contactInformation {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contactInformation h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+}
+
+.contactInformation form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contactInformation input,
+.contactInformation textarea {
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.contactInformation input:focus,
+.contactInformation textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.contactInformation textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.send {
+  background-color: #007bff;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.send:hover {
+  background-color: #0056b3;
+}
+
+/* responsive starts now */
+.hamburger{
+    display: none;
+}
+.menu-icon{
+    font-size: 20px;
+    margin-bottom: 5px;
+    background-color: white;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+@media(max-width:1420px){
+
+    .wazwaanContainer {
+        grid-template-columns: repeat(3,1fr);
+        place-items: center;
+    }
+    .wazwaanInformation{
+        width: 320px;
+    }
+    .navbarContainer{
+        max-width: 1250px;
+    }
+    .searchAddSign{
+        margin-right: 25px;
+    }
+    .footerInformation{
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 30px;
+    gap: 30px;
+    }
+   .sign{
+  left: 500px;
+
+}
+}
+@media(max-width:1350px){
+.total{
+    margin-right: 20px;
+}
+.crossIcon{
+     margin-right: 25px;
+}
+}
+@media(max-width:1050px){
+ .wazwaanContainer {
+        grid-template-columns: repeat(2,1fr);
+        place-items: center;
+    }
+    .navbarContainer{
+         padding: 5px 15px;   
+        }
+         .sign{
+  left: 310px;
+
+}  
+}
+@media(max-width:890px){
+      .sign{
+  left: 270px;
+}  
+.deliveryTotal{
+    flex-direction: column;
+    gap: 29px;
+}
+}
+@media(max-width:850px){
+    .image{
+         margin-left: 9px;
+    }
+    .price{
+    margin-left: 16px;
+}
+    .cartInformation{
+        padding: 2px 7px;
+    }
+    .cartTotal{
+        flex-direction: column;
+        gap: 40px;
+    }
+          .sign{
+  left: 230px;
+}  
+     .lists{
+        display: none;
+    }
+    .hamburger{
+        display: inline-block;
+    }
+    .menu-mobile{
+        position: absolute;
+        top: 65px;
+        width: 100%;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        padding: 15px 0;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        background-color:rgb(236, 241, 243);
+        cursor: pointer;
+    }
+    .menu-mobile a{
+         color: black;
+         font-size: 17px;
+    }
+}
+@media(max-width:780px){
+              .sign{
+  left: 200px;
+}  
+
+}
+@media(max-width:710px){
+                  .sign{
+  left: 150px;
+  max-width: 300px;
+}  
+ .wazwaanContainer {
+        grid-template-columns: repeat(1,1fr);
+        place-items: center;
+    }
+    .topDishes h2 {
+    font-size: 27px;
+    font-weight: 500;
+}
+.mobileInformation{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+    .heroInformation{
+        max-width: 500px;
+    }
+  
+   .mobileInformation h2{
+    font-size:16px;
+   }
+  .mobileImages {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .mobileImages img{
+    width: 200px;
+    height: 60px;
+  }
+}
+@media(max-width:588px){
+                     .sign{
+  left: 120px;
+  max-width: 270px;
+}
+    .heroInformation{
+        max-width: 450px;
+    }
+    .topDishes h2 {
+    font-size: 22px;
+    font-weight: 500;
+}
+.mobileInformation h2{
+    font-size:12px;
+   }
+.heroInformation h1 {
+    font-size: 35px;
+}
+.heroInformation p {
+    font-size: 20px;
+}
+.footerContainer{
+    display: block;
+}
+.navbarContainer{
+    /* padding: 3px 16px; */
+}
+}
+@media(max-width:515px){
+                       .sign{
+  left: 110px;
+  max-width: 260px;
+}
+   .logo h1{
+    font-size: 20px;
+   }
+   
+   .socialFooter{
+    max-width: 350px;
+   }
+
+      .topDishes h2 {
+    font-size: 19px;
+    font-weight: 500;
+}
+      .heroInformation{
+        max-width: 350px;
+    }
+.heroInformation h1 {
+    font-size: 25px;
+}
+.heroInformation p {
+    font-size: 19px;
+}
+.signIn {
+    /* padding: 4px 9px;
+    font-size: 15px;
+    background-color: white;
+    color: rgb(92, 60, 13);
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500; */
+       padding: 2px 5px;
+    font-size: 17px;
+    background-color: white;
+    color: rgb(92, 60, 13);
+    cursor: pointer;
+    border:none;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500;
+} 
+}
+@media(max-width:490px){
+    .deliveryInformation{
+        max-width: 400px;
+    }
+    .firstLast{
+        flex-direction: column;
+    }
+    .cszc{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .subtotal p{
+        gap: 200px;
+    }
+    .footerInformation{
+        width: 70vw;
+    }
+ .logo h1{
+    font-size: 15px;
+   }
+      .heroInformation{
+       max-width: 320px;
+           padding-left: 30px;
+    }
+.heroInformation h1 {
+    font-size: 25px;
+}
+.heroInformation p {
+    font-size: 19px;
+}
+.mobileInformation{
+    flex-direction: column;
+}
+.mobileInformation h2{max-width: 300px;}
+.icon{
+    font-size: 20px;
+}
+.cartBadge{
+    font-size: 6px;
+}
+.searchAddSign{
+   gap: 15px;
+}
+.signIn {
+    padding: 2px 5px;
+    font-size: 17px;
+    background-color: white;
+    color: rgb(92, 60, 13);
+    cursor: pointer;
+    border:none;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500;
+}
+.navbarContainer h1{
+    font-size: 20px;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+}
+
+}
+@media(max-width:450px){
+                           .sign{
+  left: 80px;
+  max-width: 260px;
+}
+.navbarContainer h1{
+    font-size: 20px;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+}
+
+}
+@media(max-width:410px){
+    .subtotal{
+        padding: 6px 20px;
+    }
+    .subtotal h3{
+        gap: 180px;
+    }
+    .sign{
+        left: 70px;
+    }
+     .logo h1{
+    font-size: 15px;
+   }
+      .heroInformation{
+       max-width: 320px;
+           padding-left: 30px;
+    }
+    .socialFooter h1{
+        font-size: 25px;
+    }
+    .socialFooter p{
+        font-size: 15px;
+    }
+.heroInformation h1 {
+    font-size: 25px;
+}
+.heroInformation p {
+    font-size: 19px;
+}
+.mobileInformation{
+    flex-direction: column;
+}
+.mobileInformation h2{max-width: 300px;}
+.icon{
+    font-size: 20px;
+}
+.cartBadge{
+    font-size: 6px;
+}
+.searchAddSign{
+   gap: 15px;
+}
+.signIn {
+    padding: 2px 5px;
+    font-size: 17px;
+    background-color: white;
+    color: rgb(92, 60, 13);
+    cursor: pointer;
+    border:none;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500;
+}
+.infoFooter h1{
+    font-size: 25px;
+}
+.touchFooter h1{
+    font-size: 25px;
+}
+.navbarContainer h1{
+    font-size: 20px;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+}
+}
+@media(max-width:396px){
+   
+                               .sign{
+  left: 75px;
+  max-width: 250px;
+}
+.navbarContainer h1{
+    font-size: 20px;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+}
+
+.heroInformation{
+       max-width: 280px;
+    }
+.heroInformation h1 {
+    font-size: 21px;
+}
+.mobileInformation h2{max-width: 200px;}
+.socialFooter{
+    max-width: 250px;
+}
+.heroInformation p {
+    font-size: 16px;
+}
+.searchAddSign{
+   gap: 15px;
+}
+.signIn {
+    padding: 2px 5px;
+    font-size: 17px;
+    background-color: white;
+    color: rgb(92, 60, 13);
+    cursor: pointer;
+    border:none;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500;
+}
+.topDishes{
+    max-width: 280px;
+}
+.topDishes h2{
+    font-size: 20px;
+}
+.subtotal p{
+    gap: 180px;
+}
+.subtotal h3{
+    gap: 200px;
+}
+}
+@media(max-width:361px){
+                                 .sign{
+  left: 55px;
+  max-width: 250px;
+}
+.subtotal p{
+    gap: 160px;
+}
+.subtotal h3{
+    gap: 160px;
+}
+}
